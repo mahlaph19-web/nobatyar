@@ -1,4 +1,4 @@
-`mermaid
+mermaid
 flowchart LR
 
 Patient["بیمار"]
@@ -27,3 +27,14 @@ Patient --> UC3
 Patient --> UC4
 Patient --> UC5
 Patient --> UC6
+Patient --> UC7
+
+Doctor --> UC2
+Doctor --> UC8
+Doctor --> UC9
+Doctor --> UC10
+
+Admin --> UC2
+Admin --> UC11
+Admin --> UC12
+Admin --> UC13
